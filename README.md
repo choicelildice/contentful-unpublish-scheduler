@@ -2,6 +2,17 @@
 
 Automatically schedule unpublish dates for Contentful entries when they are published using webhooks.
 
+## ⚠️ Important Disclaimer
+
+**This is a sample application provided for demonstration purposes only.**
+
+- This application is **NOT covered by any Contentful SLAs**
+- Use with **caution** in production environments
+- Always test in a development or staging environment first
+- Review and understand the code before deploying
+- Monitor the service after deployment to ensure it behaves as expected
+- Contentful is not responsible for any unintended unpublishing of content resulting from the use of this application
+
 ## Overview
 
 This service listens for Contentful webhook events and automatically schedules entries to be unpublished after a configurable time period (default: 365 days).
@@ -158,13 +169,14 @@ vercel logs
 
 ## Support
 
-For issues or questions:
-- Open an issue on [GitHub](https://github.com/yourusername/contentful-unpublish-scheduler/issues)
-- Contact Contentful Support
+This is an unofficial sample application provided as-is. For questions about:
+- **The application itself**: Review the code or modify it for your needs
+- **Contentful APIs**: Consult the [Contentful documentation](https://www.contentful.com/developers/docs/)
+- **Your Contentful subscription**: Contact Contentful support through official channels
 
 ## License
 
-MIT
+This sample code is provided as-is without warranty. Use at your own risk.
 
 ---
 
