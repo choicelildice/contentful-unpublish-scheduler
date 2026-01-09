@@ -1,0 +1,23 @@
+{
+  "name": "contentful-unpublish-scheduler",
+  "version": "1.0.0",
+  "description": "Automatically set unpublish dates for Contentful entries via webhooks",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "keywords": [
+    "contentful",
+    "unpublish",
+    "scheduling",
+    "automation",
+    "webhook"
+  ],
+  "author": "Contentful Solutions Architecture",
+  "license": "MIT",
+  "dependencies": {
+    "contentful-management": "^11.40.1",
+    "next": "^15.1.6"
+  }
+}
